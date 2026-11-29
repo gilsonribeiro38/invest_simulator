@@ -1,4 +1,4 @@
-Cacau Park Invest Simulator — Simulador de Investimentos
+Invest Simulator — Simulador de Investimentos
 Desenvolvido por: Gilson Ribeiro
 
 O Cacau Park Invest Simulator é uma ferramenta de simulação financeira desenvolvida em Microsoft Excel, com o objetivo de auxiliar no planejamento de investimentos e na projeção de crescimento patrimonial a longo prazo.
